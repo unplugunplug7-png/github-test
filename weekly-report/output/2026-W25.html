@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>週報 2026-W25</title>
+  <style>
+    body { font-family: 'Noto Sans TC', Arial, sans-serif; margin: 0; background: #f5f7fa; color: #333; }
+    .container { max-width: 900px; margin: 32px auto; padding: 0 16px; }
+    header { background: #1a73e8; color: white; padding: 28px 32px; border-radius: 12px 12px 0 0; }
+    header h1 { margin: 0 0 4px; font-size: 24px; }
+    header p { margin: 0; opacity: 0.85; font-size: 14px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; margin: 24px 0; }
+    .card { background: white; border-radius: 10px; padding: 20px 24px; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+    .card .label { font-size: 13px; color: #888; margin-bottom: 6px; }
+    .card .value { font-size: 32px; font-weight: 700; color: #1a73e8; }
+    .card .unit { font-size: 13px; color: #aaa; margin-left: 4px; }
+    .card .change { font-size: 13px; margin-top: 8px; }
+    .up { color: #34a853; } .down { color: #ea4335; } .same { color: #888; }
+    .target-hit { border-left: 4px solid #34a853; }
+    .target-miss { border-left: 4px solid #ea4335; }
+    table { width: 100%; border-collapse: collapse; background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 6px rgba(0,0,0,0.08); }
+    th { background: #f1f3f4; padding: 12px 16px; text-align: left; font-size: 13px; color: #555; }
+    td { padding: 12px 16px; border-top: 1px solid #f0f0f0; font-size: 14px; }
+    tr:hover td { background: #fafbff; }
+    .section-title { font-size: 16px; font-weight: 600; margin: 28px 0 12px; color: #444; }
+    footer { text-align: center; padding: 24px; color: #aaa; font-size: 12px; }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>📊 每週業務週報</h1>
+    <p>2026-W25 &nbsp;|&nbsp; 產出時間：2026-06-17 07:25</p>
+  </header>
+
+  <div class="section-title">本週關鍵指標</div>
+  <div class="cards">
+    
+    <div class="card target-hit">
+      <div class="label">👤 網站訪客數</div>
+      <div><span class="value">12,450</span><span class="unit">人</span></div>
+      <div class="change up">▲ 11.2%（上週：11200 人）</div>
+    </div>
+    <div class="card target-hit">
+      <div class="label">👤 新增會員</div>
+      <div><span class="value">340</span><span class="unit">人</span></div>
+      <div class="change up">▲ 15.3%（上週：295 人）</div>
+    </div>
+    <div class="card target-hit">
+      <div class="label">📝 訂單數</div>
+      <div><span class="value">856</span><span class="unit">筆</span></div>
+      <div class="change up">▲ 4.4%（上週：820 筆）</div>
+    </div>
+    <div class="card target-hit">
+      <div class="label">💰 營業額</div>
+      <div><span class="value">425,000</span><span class="unit">元</span></div>
+      <div class="change up">▲ 6.8%（上週：398000 元）</div>
+    </div>
+    <div class="card target-miss">
+      <div class="label">📋 客訴件數</div>
+      <div><span class="value">12</span><span class="unit">件</span></div>
+      <div class="change up">▼ 33.3%（上週：18 件）</div>
+    </div>
+    <div class="card target-hit">
+      <div class="label">⏱️ 平均回應時間</div>
+      <div><span class="value">2.3</span><span class="unit">小時</span></div>
+      <div class="change up">▼ 17.9%（上週：2.8 小時）</div>
+    </div>
+  </div>
+
+  <div class="section-title">詳細數據一覽</div>
+  <table>
+    <thead>
+      <tr>
+        <th>指標</th>
+        <th>本週</th>
+        <th>上週</th>
+        <th>目標</th>
+        <th>單位</th>
+        <th>週變動</th>
+        <th>達標</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>網站訪客數</td><td>12450</td><td>11200</td><td>12000</td><td>人</td><td><span class="up">▲ 11.2%</span></td><td><span class="up">✅ 達標</span></td></tr>
+<tr><td>新增會員</td><td>340</td><td>295</td><td>300</td><td>人</td><td><span class="up">▲ 15.3%</span></td><td><span class="up">✅ 達標</span></td></tr>
+<tr><td>訂單數</td><td>856</td><td>820</td><td>800</td><td>筆</td><td><span class="up">▲ 4.4%</span></td><td><span class="up">✅ 達標</span></td></tr>
+<tr><td>營業額</td><td>425000</td><td>398000</td><td>400000</td><td>元</td><td><span class="up">▲ 6.8%</span></td><td><span class="up">✅ 達標</span></td></tr>
+<tr><td>客訴件數</td><td>12</td><td>18</td><td>10</td><td>件</td><td><span class="up">▼ 33.3%</span></td><td><span class="down">❌ 未達</span></td></tr>
+<tr><td>平均回應時間</td><td>2.3</td><td>2.8</td><td>2.5</td><td>小時</td><td><span class="up">▼ 17.9%</span></td><td><span class="up">✅ 達標</span></td></tr>
+
+    </tbody>
+  </table>
+
+  <footer>由 Claude Code 自動產出 · 2026-06-17 07:25</footer>
+</div>
+</body>
+</html>
